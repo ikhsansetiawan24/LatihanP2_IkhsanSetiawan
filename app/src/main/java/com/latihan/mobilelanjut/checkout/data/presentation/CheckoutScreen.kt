@@ -55,7 +55,7 @@ fun CheckoutScreen() {
                 verticalArrangement = Arrangement.spacedBy(4.dp)
             ) {
                 Text(
-                    text = "Chafidz Shafrijal • NIM 42240235",
+                    text = "Ikhsan Setiawan • NIM 42240191",
                     color = Color.White,
                     fontWeight = FontWeight.Bold,
                     fontSize = 15.sp
